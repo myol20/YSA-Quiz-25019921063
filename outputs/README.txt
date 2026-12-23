@@ -1,0 +1,1 @@
+Bu klasördeki grafikler, model özeti, eğitim geçmişi, tahmin örnekleri ve sonuç JSON dosyaları `python main.py` çalıştırıldığında otomatik oluşturulur.

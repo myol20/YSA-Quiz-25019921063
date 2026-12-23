@@ -1,0 +1,21 @@
+{
+  "test_loss": 0.09527785331010818,
+  "test_accuracy": 0.9707000255584717,
+  "test_accuracy_percent": 97.07,
+  "epochs": 5,
+  "batch_size": 64,
+  "optimizer": "Adam",
+  "loss_function": "sparse_categorical_crossentropy",
+  "train_shape": [
+    60000,
+    28,
+    28
+  ],
+  "test_shape": [
+    10000,
+    28,
+    28
+  ],
+  "iterations_per_epoch": 938,
+  "total_iterations": 4690
+}

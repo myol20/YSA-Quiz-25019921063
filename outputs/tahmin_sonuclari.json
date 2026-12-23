@@ -1,0 +1,32 @@
+[
+  {
+    "ornek": 1,
+    "tahmin": 7,
+    "gercek_etiket": 7,
+    "guven": 0.9997
+  },
+  {
+    "ornek": 2,
+    "tahmin": 2,
+    "gercek_etiket": 2,
+    "guven": 0.9996
+  },
+  {
+    "ornek": 3,
+    "tahmin": 1,
+    "gercek_etiket": 1,
+    "guven": 0.9997
+  },
+  {
+    "ornek": 4,
+    "tahmin": 0,
+    "gercek_etiket": 0,
+    "guven": 0.9999
+  },
+  {
+    "ornek": 5,
+    "tahmin": 4,
+    "gercek_etiket": 4,
+    "guven": 0.9968
+  }
+]
