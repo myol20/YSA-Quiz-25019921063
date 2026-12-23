@@ -2,7 +2,7 @@
 
 ## Öğrenci Bilgileri
 - Ad Soyad: **Mustafa Yol**
-- Öğrenci Numarası: 
+- Öğrenci Numarası: **25019921063**
 
 ## Projenin Amacı
 MNIST veri setindeki el yazısı rakam görüntülerini kullanarak 0-9 arasındaki rakamları sınıflandıran bir yapay sinir ağı geliştirmek.
